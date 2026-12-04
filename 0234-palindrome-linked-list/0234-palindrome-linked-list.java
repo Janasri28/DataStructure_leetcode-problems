@@ -15,13 +15,13 @@
         ListNode slow = head;
         ListNode fast = head;
 
-        // Find middle
+       
         while (fast.next != null && fast.next.next != null) {
             slow = slow.next;
             fast = fast.next.next;
         }
 
-        // Reverse second half
+        
         ListNode prev = null;
         ListNode current = slow.next;
 
@@ -32,7 +32,7 @@
             current = next;
         }
 
-        // Compare both halves
+    
         ListNode first = head;
         ListNode second = prev;
 
