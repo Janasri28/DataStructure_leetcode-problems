@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/0006-zigzag-conversion) |
 | [0058-length-of-last-word](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/0151-reverse-words-in-a-string) |
+| [0171-excel-sheet-column-number](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/0171-excel-sheet-column-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/0392-is-subsequence) |
 ## Sorting
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/0009-palindrome-number) |
+| [0171-excel-sheet-column-number](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/0171-excel-sheet-column-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/Janasri28/DataStructure_leetcode-problems/tree/master/2235-add-two-integers) |
 ## Bit Manipulation
